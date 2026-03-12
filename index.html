@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Email System Pro - Weeks 3, 4, 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Email   Automation <small> </small></h2>
+        
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Search emails...">
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="emailTo" placeholder="Recipient (e.g. test@mail.com)">
+            <input type="text" id="emailSub" placeholder="Subject">
+            <textarea id="emailMsg" placeholder="Message content..."></textarea>
+            <button id="btnSend">Send & Create</button>
+        </div>
+
+        <p id="feedback"></p> <div class="list-container">
+            <h3>Inbox History</h3>
+            <ul id="emailList"></ul>
+            
+            <div class="pagination">
+                <button onclick="changePage('prev')">Previous</button>
+                <span id="pageNumber">Page 1</span>
+                <button onclick="changePage('next')">Next</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
